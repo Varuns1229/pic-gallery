@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Art of Impact</title>
+    <script>
+      // Back from Microsoft sign-in: paint the sign-in cover's green before the app loads, so there's no white flash
+      if (/\/callback\/?$/.test(location.pathname)) document.documentElement.style.background = '#12331F';
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
